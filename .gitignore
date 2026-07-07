@@ -1,0 +1,27 @@
+# Python
+backend/venv/
+backend/__pycache__/
+backend/**/*.py[cod]
+
+# Environment
+backend/.env
+
+# Database
+backend/db.sqlite3
+
+# Media
+backend/media/
+
+# Static files
+backend/staticfiles/
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node (for the frontend later)
+frontend/node_modules/
+frontend/dist/
